@@ -16,6 +16,13 @@
   }
 
   const PRIZES = [
+    makePrize("cs-prime", "CS2 • PRIME STATUS", "КС-прайм", "Прайм-статус для Counter-Strike 2 — рейтинговые матчи, еженедельные дропы и медали!", "🎯", "#f59e0b"),
+    makePrize("steam-350", "STEAM WALLET", "Стим счёт 350 гривен", "Пополнение кошелька Steam на 350 ₴ — на игру, скины или DLC.", "💳", "#38bdf8"),
+    makePrize("fortnite-skin", "FORTNITE • OUTFIT", "Скин Фортнайт", "Скин Fortnite на выбор из магазина.", "⚡", "#c084fc"),
+    makePrize("starli-postcard", "STARLI SPECIAL", "Открытка для Старли", "Персональная новогодняя открытка с тёплым пожеланием специально для Старли.", "💌", "#ff5ca8"),
+    makePrize("starli-avatar", "STARLI SPECIAL", "Аватарка для Старли", "Кастомная аватарка для профиля — выбирает Старли.", "🎀", "#c084fc"),
+    makePrize("starli-game-night", "STARLI SPECIAL", "Вечер по выбору Старли", "Старли выбирает игру или занятие на совместный вечер.", "🎮", "#38bdf8"),
+    makePrize("starli-secret", "STARLI SPECIAL", "Секретный подарок для Старли", "Маленький сюрприз от тебя — без спойлеров до вручения.", "🎁", "#fbbf24"),
     makePrize("stars-50", "TELEGRAM STARS", "Telegram Stars — 50 звёзд", "Небольшой подарок в Telegram Stars.", "⭐", "#fbbf24"),
     makePrize("stars-100", "TELEGRAM STARS", "Telegram Stars — 100 звёзд", "Пополнение Telegram Stars на 100 звёзд.", "⭐", "#f59e0b"),
     makePrize("stars-250", "TELEGRAM STARS", "Telegram Stars — 250 звёзд", "Пополнение Telegram Stars на 250 звёзд.", "🌟", "#fbbf24"),
