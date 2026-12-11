@@ -122,7 +122,7 @@
     const jackpotIds = new Set(['cs-prime', 'steam-350', 'fortnite-skin']);
     const weightedPool = pool.map((prize) => ({
       prize,
-      weight: jackpotIds.has(prize.id) ? 1 : 8
+      weight: jackpotIds.has(prize.id) ? 1 : 100
     }));
     const totalWeight = weightedPool.reduce((sum, item) => sum + item.weight, 0);
     let roll = secureRandomInt(totalWeight);
