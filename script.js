@@ -117,7 +117,21 @@
   function pickRandomPrize() {
     const available = PRIZES.filter((p) => !seenPrizeIds.has(p.id));
     const pool = available.length > 0 ? available : PRIZES;
-    return pool[secureRandomInt(pool.length)];
+
+    // Главные призы — редкие джекпоты; остальные награды выпадают чаще.
+    const jackpotIds = new Set(['cs-prime', 'steam-350', 'fortnite-skin']);
+    const weightedPool = pool.map((prize) => ({
+      prize,
+      weight: jackpotIds.has(prize.id) ? 1 : 8
+    }));
+    const totalWeight = weightedPool.reduce((sum, item) => sum + item.weight, 0);
+    let roll = secureRandomInt(totalWeight);
+
+    for (const item of weightedPool) {
+      roll -= item.weight;
+      if (roll < 0) return item.prize;
+    }
+    return pool[pool.length - 1];
   }
 
   // Stars background
