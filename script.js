@@ -33,8 +33,8 @@
     makePrize("fortnite-2800", "FORTNITE • V-BUCKS", "Fortnite — 2 800 V-Bucks", "Игровая валюта Fortnite.", "🪙", "#0ea5e9"),
     makePrize("fortnite-5000", "FORTNITE • V-BUCKS", "Fortnite — 5 000 V-Bucks", "Игровая валюта Fortnite.", "💠", "#818cf8"),
     makePrize("fortnite-10000", "FORTNITE • V-BUCKS", "Fortnite — 10 000 V-Bucks", "Крупный набор V-Bucks.", "💠", "#8b5cf6"),
-    makePrize("nitro-month", "DISCORD NITRO", "Discord Nitro — 1 месяц", "Подписка Discord Nitro на один месяц.", "💜", "#8b5cf6"),
     makePrize("nitro-year", "DISCORD NITRO", "Discord Nitro — 1 год", "Подписка Discord Nitro на один год.", "💜", "#a78bfa"),
+    makePrize("telegram-premium-year", "TELEGRAM PREMIUM", "Telegram Premium — 1 год", "Подписка Telegram Premium на один год.", "⭐", "#38bdf8"),
     makePrize("steam-100", "STEAM WALLET", "Steam — баланс 100 ₴", "Пополнение кошелька Steam на 100 гривен.", "🎮", "#38bdf8"),
     makePrize("steam-300", "STEAM WALLET", "Steam — баланс 300 ₴", "Пополнение кошелька Steam на 300 гривен.", "🎮", "#0ea5e9"),
     makePrize("steam-500", "STEAM WALLET", "Steam — баланс 500 ₴", "Пополнение кошелька Steam на 500 гривен.", "🕹️", "#60a5fa"),
@@ -51,7 +51,6 @@
     makePrize("stars-5000", "TELEGRAM STARS", "Telegram Stars — 5 000 звёзд", "Большой набор Telegram Stars.", "🌠", "#f59e0b"),
     makePrize("fortnite-13500", "FORTNITE • V-BUCKS", "Fortnite — 13 500 V-Bucks", "Очень большой набор V-Bucks.", "💠", "#8b5cf6"),
     makePrize("steam-1000", "STEAM WALLET", "Steam — баланс 1 000 ₴", "Пополнение кошелька Steam на 1 000 гривен.", "🎮", "#38bdf8"),
-    makePrize("nitro-basic", "DISCORD NITRO", "Discord Nitro Basic — 1 месяц", "Подписка Discord Nitro Basic на один месяц.", "💜", "#a78bfa"),
     makePrize("nft-unique", "TELEGRAM NFT", "Telegram NFT — уникальный подарок", "Уникальный цифровой подарок Telegram.", "💫", "#fbbf24")
   ];
 
