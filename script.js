@@ -1,54 +1,51 @@
 (() => {
   'use strict';
 
+  function makePrize(id, tag, title, desc, emoji, accent) {
+    return {
+      id,
+      tag,
+      title,
+      desc,
+      colors: [accent, '#ffffff', '#f5c2ff', '#8b5cf6'],
+      iconSvg: `<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${title}">
+        <circle cx="32" cy="32" r="29" fill="${accent}" fill-opacity=".16" stroke="${accent}" stroke-width="2.5"/>
+        <text x="32" y="44" text-anchor="middle" font-size="32" font-family="Apple Color Emoji, Segoe UI Emoji, sans-serif">${emoji}</text>
+      </svg>`
+    };
+  }
+
   const PRIZES = [
-    {
-      id: 'cs-prime',
-      tag: 'CS2 • PRIME STATUS',
-      title: 'КС-прайм',
-      desc: 'Прайм-статус для Counter-Strike 2 — рейтинговые матчи, еженедельный дроп и медали!',
-      colors: ['#f59e0b', '#fbbf24', '#ffffff', '#fb923c'],
-      iconSvg: `
-        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="32" cy="32" r="24" stroke="#fbbf24" stroke-width="3.5"/>
-          <circle cx="32" cy="32" r="8" fill="#fbbf24"/>
-          <path d="M32 4V16M32 48V60M4 32H16M48 32H60" stroke="#fef08a" stroke-width="3.5" stroke-linecap="round"/>
-        </svg>
-      `,
-    },
-    {
-      id: 'steam-350',
-      tag: 'STEAM WALLET',
-      title: 'Стим счёт 350 гривен',
-      desc: 'Пополнение кошелька Steam на 350 ₴ — можно взять игру со скидкой, скины или DLC!',
-      colors: ['#38bdf8', '#7dd3fc', '#ffffff', '#818cf8'],
-      iconSvg: `
-        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <rect x="8" y="14" width="48" height="36" rx="10" stroke="#38bdf8" stroke-width="3.5"/>
-          <path d="M8 25H56" stroke="#7dd3fc" stroke-width="3.5"/>
-          <circle cx="43" cy="37" r="4.5" fill="#38bdf8"/>
-          <text x="16" y="42" fill="#e0f2fe" font-family="sans-serif" font-weight="800" font-size="13">350₴</text>
-        </svg>
-      `,
-    },
-    {
-      id: 'fortnite-skin',
-      tag: 'FORTNITE • OUTFIT',
-      title: 'Скин Фортнайт',
-      desc: 'Крутой скин для Fortnite на твой выбор из магазина — пора забирать топ-1 красиво!',
-      colors: ['#c084fc', '#ff5ca8', '#ffffff', '#60a5fa'],
-      iconSvg: `
-        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M35 6L15 36H30L27 58L49 27H33L35 6Z" fill="url(#fnGrad)" stroke="#f5d0fe" stroke-width="2.5" stroke-linejoin="round"/>
-          <defs>
-            <linearGradient id="fnGrad" x1="15" y1="6" x2="49" y2="58" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#f472b6"/>
-              <stop offset="1" stop-color="#8b5cf6"/>
-            </linearGradient>
-          </defs>
-        </svg>
-      `,
-    },
+    makePrize("stars-50", "TELEGRAM STARS", "Telegram Stars — 50 звёзд", "Небольшой подарок в Telegram Stars.", "⭐", "#fbbf24"),
+    makePrize("stars-100", "TELEGRAM STARS", "Telegram Stars — 100 звёзд", "Пополнение Telegram Stars на 100 звёзд.", "⭐", "#f59e0b"),
+    makePrize("stars-250", "TELEGRAM STARS", "Telegram Stars — 250 звёзд", "Пополнение Telegram Stars на 250 звёзд.", "🌟", "#fbbf24"),
+    makePrize("stars-500", "TELEGRAM STARS", "Telegram Stars — 500 звёзд", "Пополнение Telegram Stars на 500 звёзд.", "🌟", "#eab308"),
+    makePrize("stars-1000", "TELEGRAM STARS", "Telegram Stars — 1 000 звёзд", "Пополнение Telegram Stars на 1 000 звёзд.", "✨", "#f59e0b"),
+    makePrize("stars-2500", "TELEGRAM STARS", "Telegram Stars — 2 500 звёзд", "Большой запас Telegram Stars.", "✨", "#fbbf24"),
+    makePrize("fortnite-1500", "FORTNITE • V-BUCKS", "Fortnite — 1 500 V-Bucks", "Игровая валюта Fortnite.", "🪙", "#38bdf8"),
+    makePrize("fortnite-2800", "FORTNITE • V-BUCKS", "Fortnite — 2 800 V-Bucks", "Игровая валюта Fortnite.", "🪙", "#0ea5e9"),
+    makePrize("fortnite-5000", "FORTNITE • V-BUCKS", "Fortnite — 5 000 V-Bucks", "Игровая валюта Fortnite.", "💠", "#818cf8"),
+    makePrize("fortnite-10000", "FORTNITE • V-BUCKS", "Fortnite — 10 000 V-Bucks", "Крупный набор V-Bucks.", "💠", "#8b5cf6"),
+    makePrize("nitro-month", "DISCORD NITRO", "Discord Nitro — 1 месяц", "Подписка Discord Nitro на один месяц.", "💜", "#8b5cf6"),
+    makePrize("nitro-year", "DISCORD NITRO", "Discord Nitro — 1 год", "Подписка Discord Nitro на один год.", "💜", "#a78bfa"),
+    makePrize("steam-100", "STEAM WALLET", "Steam — баланс 100 ₴", "Пополнение кошелька Steam на 100 гривен.", "🎮", "#38bdf8"),
+    makePrize("steam-300", "STEAM WALLET", "Steam — баланс 300 ₴", "Пополнение кошелька Steam на 300 гривен.", "🎮", "#0ea5e9"),
+    makePrize("steam-500", "STEAM WALLET", "Steam — баланс 500 ₴", "Пополнение кошелька Steam на 500 гривен.", "🕹️", "#60a5fa"),
+    makePrize("nft-basic", "TELEGRAM NFT", "Telegram NFT — обычный подарок", "Коллекционный подарок Telegram.", "🎁", "#fb7185"),
+    makePrize("nft-uncommon", "TELEGRAM NFT", "Telegram NFT — необычный подарок", "Необычный коллекционный подарок Telegram.", "🧸", "#f472b6"),
+    makePrize("nft-rare", "TELEGRAM NFT", "Telegram NFT — редкий подарок", "Редкий коллекционный подарок Telegram.", "💎", "#38bdf8"),
+    makePrize("nft-epic", "TELEGRAM NFT", "Telegram NFT — эпический подарок", "Эпический коллекционный подарок Telegram.", "🌌", "#8b5cf6"),
+    makePrize("nft-legendary", "TELEGRAM NFT", "Telegram NFT — легендарный подарок", "Легендарный коллекционный подарок Telegram.", "👑", "#fbbf24"),
+    makePrize("nft-collectible", "TELEGRAM NFT", "Telegram NFT — коллекционный подарок", "Коллекционный Telegram-подарок.", "🎀", "#f472b6"),
+    makePrize("nft-limited", "TELEGRAM NFT", "Telegram NFT — лимитированный подарок", "Лимитированный Telegram-подарок.", "🌹", "#fb7185"),
+    makePrize("nft-gift", "TELEGRAM NFT", "Telegram NFT — collectible", "Цифровой коллекционный подарок Telegram.", "🪄", "#a78bfa"),
+    makePrize("nft-rare-collectible", "TELEGRAM NFT", "Telegram NFT — редкий collectible", "Редкий цифровой collectible.", "🦋", "#60a5fa"),
+    makePrize("nft-premium", "TELEGRAM NFT", "Telegram NFT — premium collectible", "Премиальный цифровой collectible.", "🏆", "#fbbf24"),
+    makePrize("stars-5000", "TELEGRAM STARS", "Telegram Stars — 5 000 звёзд", "Большой набор Telegram Stars.", "🌠", "#f59e0b"),
+    makePrize("fortnite-13500", "FORTNITE • V-BUCKS", "Fortnite — 13 500 V-Bucks", "Очень большой набор V-Bucks.", "💠", "#8b5cf6"),
+    makePrize("steam-1000", "STEAM WALLET", "Steam — баланс 1 000 ₴", "Пополнение кошелька Steam на 1 000 гривен.", "🎮", "#38bdf8"),
+    makePrize("nitro-basic", "DISCORD NITRO", "Discord Nitro Basic — 1 месяц", "Подписка Discord Nitro Basic на один месяц.", "💜", "#a78bfa"),
+    makePrize("nft-unique", "TELEGRAM NFT", "Telegram NFT — уникальный подарок", "Уникальный цифровой подарок Telegram.", "💫", "#fbbf24")
   ];
 
   // DOM
@@ -275,6 +272,7 @@
 
   function showPrize(prize) {
     prizeCard.setAttribute('data-prize', prize.id);
+    prizeCard.style.setProperty('--prize-accent', prize.colors[0]);
     prizeTag.textContent = prize.tag;
     prizeIconWrap.innerHTML = prize.iconSvg;
     prizeTitle.textContent = prize.title;
